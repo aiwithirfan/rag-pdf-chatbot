@@ -1,0 +1,8 @@
+streamlit
+langchain
+pinecone-client
+sentence-transformers
+pypdf
+python-dotenv
+groq
+PyPDF2
